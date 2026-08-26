@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- PYSCRIPT CDN -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <!-- BOOTSTRAP CDN -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+     <!-- INLINE CSS-->
+     <style>
+
+        body{
+            background-color: lemonchiffon;
+        }
+
+        .btn{
+            margin: 4px 2px;
+            display: inline-block;
+        }
+
+     </style>
+
+     <title>Drill #2</title>
+
+</head>
+
+<body>
+
+    <div class="container mt-5 text-center" style="color:darkgreen">
+
+        <h1>Arithmetic Calculator</h1>
+
+    </div>
+
+    <div class="container w-50 mt-5 p-5 rounded-5 border" style="background-color: rgb(99, 189, 164);">
+    
+        <div id="result" style="background-color: rgb(217, 255, 234); color: darkgreen;" class="container text-center rounded-4 border p-5"></div>
+        <br>
+
+        <form>
+
+            <div class="row">
+
+                <div class="col-md-6">
+
+
+                    <!-- Addition -->
+                    <input type="button" py-click="adding_numbers" value="Add" class="btn btn-danger">
+
+                    <!-- Subtraction -->
+                    <input type="button" py-click="subtracting_numbers" value="Subract" class="btn btn-warning">
+       
+                    <!-- Multiplication -->
+                    <input type="button" py-click="multiplying_numbers" value="Multiply" class="btn btn-primary">
+
+                    <!-- Exponent -->
+                    <input type="button" py-click="exponentiating_numbers" value="Exponentiate" class="btn btn-primary">
+
+                    <!-- Float Division -->
+                    <input type="button" py-click="dividing_float" value="Float Division" class="btn btn-success">
+
+                    <!-- Floor Division -->
+                    <input type="button" py-click="dividing_floor" value="Floor Division" class="btn btn-success">
+
+                    <!-- Modulo -->
+                    <input type="button" py-click="modulo_numbers" value="Modulo" class="btn btn-info">
+            
+                </div>
+
+                <br><br>
+
+                <div class="col-md-6">
+                
+                    <!-- Input Numbers -->
+
+                    <input type="number" id="num1" placeholder="Enter the first number" class="form-control"><br>
+        
+                    <input type="number" id="num2" placeholder="Enter the second number" class="form-control"><br>
+
+                </div>
+            
+            </div>
+
+        </form>
+
+    </div>
+
+    <py-script src="main.py"></py-script>
+
+</body>
+
+</html>
